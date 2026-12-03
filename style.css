@@ -278,7 +278,8 @@ h1 {
   }
 
   .flow-copy {
-    float: left;
+    display: inline-block;
+    vertical-align: top;
     width: 48%;
   }
 
