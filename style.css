@@ -45,7 +45,14 @@ a:focus-visible {
 main {
   position: relative;
   z-index: 1;
-  padding: clamp(var(--size-10), 14vw, 11rem) 0 clamp(var(--size-10), 12vw, 9rem);
+  padding-top: clamp(var(--size-10), 14vw, 11rem);
+}
+
+.site-footer {
+  padding: 1.5rem 0 3rem;
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: center;
 }
 
 .hero {
